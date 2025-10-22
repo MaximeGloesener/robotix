@@ -1,0 +1,13 @@
+train: /home/maxglo/maxime/eurobot/2025-6/train/images
+val: /home/maxglo/maxime/eurobot/2025-6/valid/images
+test: /home/maxglo/maxime/eurobot/2025-6/test/images
+
+nc: 2
+names: ['can', 'plank']
+
+roboflow:
+  workspace: ezbot
+  project: 2025
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ezbot/2025/dataset/6
